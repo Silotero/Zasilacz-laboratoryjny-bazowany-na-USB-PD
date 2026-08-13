@@ -1,0 +1,22 @@
+# --- KICAD ---
+*.bak
+*-bak
+*.bck
+*~
+_autosave-*
+*.tmp
+*.lock
+*.net
+*.dcm
+*.kicad_prl
+fp-info-cache
+Zasilacz-laboratoryjny-bazowany-na-USB-PD/
+Zasilacz-laboratoryjny-bazowany-na-USB-PD/
+
+# --- ARDUINO ---
+# Ignoruj foldery budowania (kompilacji)
+build/
+*.elf
+*.hex
+*.bin
+*.map
